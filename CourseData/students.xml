@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<students>
+    <student>
+        <enrolledCourseIds>
+            <courseId>MATH200</courseId>
+        </enrolledCourseIds>
+        <name>Ravi Shankar</name>
+        <password>p1</password>
+        <username>s1</username>
+    </student>
+    <student>
+        <enrolledCourseIds>
+            <courseId>CS101</courseId>
+        </enrolledCourseIds>
+        <name>Umang</name>
+        <password>p2</password>
+        <username>s2</username>
+    </student>
+</students>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<courses>
+    <course>
+        <dayOfWeek>Mon/Wed/Fri</dayOfWeek>
+        <id>CS101</id>
+        <instructor>Dr. Ravi</instructor>
+        <name>Intro to Java</name>
+        <remainingSeats>9</remainingSeats>
+        <time>9:00 AM - 9:50 AM</time>
+        <totalSeats>10</totalSeats>
+    </course>
+    <course>
+        <dayOfWeek>Tue/Thu</dayOfWeek>
+        <id>MATH200</id>
+        <instructor>Prof. Nitish</instructor>
+        <name>Calculus II</name>
+        <remainingSeats>4</remainingSeats>
+        <time>1:00 PM - 2:15 PM</time>
+        <totalSeats>5</totalSeats>
+    </course>
+    <course>
+        <dayOfWeek>Mon/Wed</dayOfWeek>
+        <id>ART150</id>
+        <instructor>Dr. Prason</instructor>
+        <name>Art History</name>
+        <remainingSeats>2</remainingSeats>
+        <time>11:00 AM - 12:15 PM</time>
+        <totalSeats>2</totalSeats>
+    </course>
+</courses>

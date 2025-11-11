@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<grades>
+    <grade>
+        <studentUsername>s1</studentUsername>
+        <courseId>HIST101</courseId>
+        <courseName>World History</courseName>
+        <letterGrade>A-</letterGrade>
+        <semester>Fall 2024</semester>
+    </grade>
+    <grade>
+        <studentUsername>s1</studentUsername>
+        <courseId>PHYS150</courseId>
+        <courseName>Intro to Physics</courseName>
+        <letterGrade>B+</letterGrade>
+        <semester>Fall 2024</semester>
+    </grade>
+    <grade>
+        <studentUsername>s2</studentUsername>
+        <courseId>CHEM110</courseId>
+        <courseName>General Chemistry</courseName>
+        <letterGrade>A</letterGrade>
+        <semester>Spring 2025</semester>
+    </grade>
+</grades>
